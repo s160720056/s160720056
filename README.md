@@ -1,18 +1,21 @@
 # 💫 About Me
 
-👋 Hi, I'm Fernando Wilim, S.Kom., a Software Engineer and Web Developer with a background in Information Systems and experience spanning software development, education, and business operations.
+👋 Hi, I'm Fernando Wilim, S.Kom., a Software Engineer and Web Developer with a background in Information Systems and professional experience across software development, education, and business operations.
 
-I specialize in designing, developing, and maintaining web-based applications using **Laravel, PHP, JavaScript, HTML, CSS, and Python**. Throughout my development journey, I have worked on various projects for different organizations and business needs, ranging from custom management systems to business-oriented web applications.
+I specialize in designing, developing, and maintaining web-based applications using **Laravel, PHP, JavaScript, HTML, CSS, and Python**. Throughout my development journey, I have worked on various software projects for different organizations, companies, and business requirements.
 
-My experience includes developing several Laravel-based applications, such as:
+My development experience includes:
+
 - **ScalePro** – A web-based weighbridge management system for truck weighing transactions, data management, and business monitoring.
 - **Accounting & Bookkeeping Systems** – Applications designed to support financial records and company bookkeeping processes.
 - **Company Profile Websites** – Websites developed for different companies to establish their online presence and showcase their business identity.
 - **Customer Relationship Management (CRM) Systems** – Laravel-based applications developed to support customer management and business operations.
+- **Client-Based Software Development** – Experience working at a Software House, developing various web applications and customized solutions based on different client requirements.
+- **PHP Native Student Management System** – My first software development project, built for a basketball organization to manage student information and administrative records.
 
-My first software development project was a **PHP Native Student Management System for a Basketball Organization**, where I built an application to manage student information and administrative records. This project marked the beginning of my journey in software development and helped establish my foundation in backend programming and database management.
+One aspect of my development journey that I particularly value is that these projects were initially designed and developed without relying on AI coding assistants or AI-generated code. I built my foundation through independent problem-solving, understanding documentation, writing code, debugging, and learning directly from practical development challenges. This experience helped me develop a stronger understanding of programming fundamentals and software development processes.
 
-Beyond software development, I have experience working as a **Coding Teacher**, teaching Python and web development, and as an **Operational Manager**, overseeing daily operations, scheduling, and team coordination. These experiences have strengthened my ability to connect technical solutions with real-world business requirements.
+Beyond software development, I have also worked as a **Coding Teacher**, teaching Python and web development, and as an **Operational Manager**, overseeing daily operations, scheduling, and team coordination. These experiences have strengthened my ability to connect technical solutions with real-world business requirements.
 
 I am also interested in **IT Infrastructure, System Architecture, Artificial Intelligence, Machine Learning, and Cybersecurity**, particularly in exploring how emerging technologies can improve system reliability, operational efficiency, and business processes.
 
