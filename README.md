@@ -1,6 +1,16 @@
-# 💫 About Me:
-👋 About Me<br><br>I’m Fernando Wilim, S.Kom., a Software Engineer & Web Developer with professional experience across education and operations roles in different organizations, as well as working as an Independent Web Developer.<br><br>I specialize in building web applications using Laravel, PHP, JavaScript, HTML/CSS, and Python, and have successfully developed and launched my own web-based products — from planning and development to deployment and maintenance.<br><br>Previously, I also worked as a Coding Teacher, teaching Python and web development, and as an Operational Manager, managing daily operations, scheduling, and team coordination. These roles strengthened my skills in leadership, communication, and problem-solving within technical and non-technical environments.
+# 💫 About Me
 
+👋 Hi, I'm Fernando Wilim, S.Kom., a Software Engineer and Web Developer with a background in Information Systems and experience spanning software development, education, and business operations.
+
+I specialize in designing, developing, and maintaining web-based applications using **Laravel, PHP, JavaScript, HTML, CSS, and Python**. I have hands-on experience building software products from the initial planning and system design stages to development, deployment, and ongoing maintenance.
+
+One of my notable projects is **ScalePro**, a web-based weighbridge management system designed to streamline truck weighing transactions, data management, and business monitoring. Through this project, I gained practical experience in application architecture, database management, multi-tenant systems, and server deployment.
+
+Beyond software development, I have experience working as a **Coding Teacher**, teaching Python and web development, and as an **Operational Manager**, overseeing daily operations, scheduling, and team coordination. These experiences have strengthened my ability to connect technical solutions with real-world business requirements.
+
+I am also interested in **IT Infrastructure, System Architecture, Artificial Intelligence, Machine Learning, and Cybersecurity**, particularly in exploring how emerging technologies can improve system reliability, operational efficiency, and business processes.
+
+My goal is to continuously grow as a technology professional, combining technical expertise with analytical thinking, problem-solving, and management capabilities to develop practical and impactful solutions.
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/wilim_san) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/fernando-wilim) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:xtrac8996@gmail.com) 
