@@ -1,12 +1,12 @@
 # 👋 Hi, I'm Fernando Wilim!
 
-\<div align="center">
+<div align="center">
 
 ### Software Engineer | Laravel Developer | Web Application Developer
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Practical+Software+Solutions;Laravel+%26+PHP+Web+Development;From+Ideas+to+Production;Exploring+AI%2C+Infrastructure+%26+Cybersecurity](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Building+Practical+Software+Solutions;Laravel+%26+PHP+Web+Development;From+Ideas+to+Production;Exploring+AI%2C+Infrastructure+%26+Cybersecurity)" alt="Typing SVG" />
+<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Practical+Software+Solutions;Laravel+%26+PHP+Web+Development;From+Ideas+to+Production;Exploring+AI%2C+Infrastructure+%26+Cybersecurity](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Building+Practical+Software+Solutions;Laravel+%26+PHP+Web+Development;From+Ideas+to+Production;Exploring+AI%2C+Infrastructure+%26+Cybersecurity)" alt="Typing SVG" />
 
-\</div>
+</div>
 
 ---
 
@@ -63,17 +63,17 @@ To continuously grow as a technology professional by combining software engineer
 
 ## 🌐 Connect With Me
 
-\<p align="left">
-&#x20; \<a href="[https://instagram.com/wilim_san](https://instagram.com/wilim_san)">
-&#x20;   \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://linkedin.com/in/fernando-wilim](https://linkedin.com/in/fernando-wilim)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:xtrac8996\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="left">
+&#x20; <a href="[https://instagram.com/wilim_san](https://instagram.com/wilim_san)">
+&#x20;   <img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />
+&#x20; </a>
+&#x20; <a href="[https://linkedin.com/in/fernando-wilim](https://linkedin.com/in/fernando-wilim)">
+&#x20;   <img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; </a>
+&#x20; <a href="mailto\:xtrac8996\@gmail.com">
+&#x20;   <img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; </a>
+</p>
 
 ---
 
@@ -81,29 +81,29 @@ To continuously grow as a technology professional by combining software engineer
 
 ### Core Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=php,laravel,js,python,html,css&perline=8](https://skillicons.dev/icons?i=php,laravel,js,python,html,css\&perline=8)" />
-\</p>
+<p>
+&#x20; <img src="[https://skillicons.dev/icons?i=php,laravel,js,python,html,css&perline=8](https://skillicons.dev/icons?i=php,laravel,js,python,html,css\&perline=8)" />
+</p>
 
 ### Frontend & Frameworks
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=bootstrap,tailwind,sass,jquery,flutter&perline=8](https://skillicons.dev/icons?i=bootstrap,tailwind,sass,jquery,flutter\&perline=8)" />
-\</p>
+<p>
+&#x20; <img src="[https://skillicons.dev/icons?i=bootstrap,tailwind,sass,jquery,flutter&perline=8](https://skillicons.dev/icons?i=bootstrap,tailwind,sass,jquery,flutter\&perline=8)" />
+</p>
 
 Additional experience: Ionic, Framework7, React Query, WordPress.
 
 ### Database & Data Processing
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,sqlite&perline=8](https://skillicons.dev/icons?i=mysql,mongodb,sqlite\&perline=8)" />
-\</p>
+<p>
+&#x20; <img src="[https://skillicons.dev/icons?i=mysql,mongodb,sqlite&perline=8](https://skillicons.dev/icons?i=mysql,mongodb,sqlite\&perline=8)" />
+</p>
 
 Additional tools: NumPy, Pandas.
 
 ### Development Tools & Infrastructure
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,linux,arduino&perline=8](https://skillicons.dev/icons?i=git,github,linux,arduino\&perline=8)" /> \</p>
+<p>   <img src="[https://skillicons.dev/icons?i=git,github,linux,arduino&perline=8](https://skillicons.dev/icons?i=git,github,linux,arduino\&perline=8)" /> </p>
 
 Additional tools and platforms: NPM, Gradle, Windows Terminal, Ubuntu, Proxmox, VMware, cPanel, Selenium, and Home Assistant.
 
@@ -113,9 +113,9 @@ C, C++, C#, Java, Go, Kotlin, Swift.
 
 ### UI/UX & Design
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=figma&perline=8](https://skillicons.dev/icons?i=figma\&perline=8)" />
-\</p>
+<p>
+&#x20; <img src="[https://skillicons.dev/icons?i=figma&perline=8](https://skillicons.dev/icons?i=figma\&perline=8)" />
+</p>
 
 Additional tools: Adobe XD, Canva.
 
@@ -123,37 +123,37 @@ Additional tools: Adobe XD, Canva.
 
 ## 📊 GitHub Analytics
 
-\<div align="center">
+<div align="center">
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=s160720056&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false](https://github-readme-stats.vercel.app/api?username=s160720056\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true\&count_private=false)" />
+<img height="165" src="[https://github-readme-stats.vercel.app/api?username=s160720056&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false](https://github-readme-stats.vercel.app/api?username=s160720056\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true\&count_private=false)" />
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=s160720056&layout=compact&theme=tokyonight&hide_border=true&count_private=false](https://github-readme-stats.vercel.app/api/top-langs/?username=s160720056\&layout=compact\&theme=tokyonight\&hide_border=true\&count_private=false)" />
+<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=s160720056&layout=compact&theme=tokyonight&hide_border=true&count_private=false](https://github-readme-stats.vercel.app/api/top-langs/?username=s160720056\&layout=compact\&theme=tokyonight\&hide_border=true\&count_private=false)" />
 
-\<br/>
+<br/>
 
-\<img src="[https://streak-stats.demolab.com?user=s160720056&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=s160720056\&theme=tokyonight\&hide_border=true)" />
+<img src="[https://streak-stats.demolab.com?user=s160720056&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=s160720056\&theme=tokyonight\&hide_border=true)" />
 
-\</div>
+</div>
 
 ---
 
 ## 🏆 GitHub Achievements
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=s160720056&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1](https://github-profile-trophy.vercel.app/?username=s160720056\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=4\&row=1)" />
+<img src="[https://github-profile-trophy.vercel.app/?username=s160720056&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1](https://github-profile-trophy.vercel.app/?username=s160720056\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=4\&row=1)" />
 
-\</div>
+</div>
 
 ---
 
 ## 📈 Contribution Activity
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=s160720056&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=s160720056\&theme=tokyo-night\&hide_border=true\&area=true)" />
+<img src="[https://github-readme-activity-graph.vercel.app/graph?username=s160720056&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=s160720056\&theme=tokyo-night\&hide_border=true\&area=true)" />
 
-\</div>
+</div>
 
 ---
 
@@ -161,35 +161,35 @@ Additional tools: Adobe XD, Canva.
 
 A little music makes every coding session better.
 
-\<!--
+<!--
 Enable this section after connecting your Spotify account:
 [https://spotify-recently-played.jeffreyca.workers.dev/](https://spotify-recently-played.jeffreyca.workers.dev/)
 
 Replace YOUR_WIDGET_ID with the ID generated by the service.
 
-\<img src="[https://spotify-recently-played.jeffreyca.workers.dev/svg?user=YOUR_WIDGET_ID&theme=tokyonight&count=3](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=YOUR_WIDGET_ID\&theme=tokyonight\&count=3)" />
+<img src="[https://spotify-recently-played.jeffreyca.workers.dev/svg?user=YOUR_WIDGET_ID&theme=tokyonight&count=3](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=YOUR_WIDGET_ID\&theme=tokyonight\&count=3)" />
 \-->
 
 ---
 
 ## 👀 Profile Visitors
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://komarev.com/ghpvc/?username=s160720056&label=Profile%20Views&color=36BCF7&style=for-the-badge](https://komarev.com/ghpvc/?username=s160720056\&label=Profile%20Views\&color=36BCF7\&style=for-the-badge)" />
+<img src="[https://komarev.com/ghpvc/?username=s160720056&label=Profile%20Views&color=36BCF7&style=for-the-badge](https://komarev.com/ghpvc/?username=s160720056\&label=Profile%20Views\&color=36BCF7\&style=for-the-badge)" />
 
-\<br/>\<br/>
+<br/><br/>
 
 **Thanks for visiting my profile!**
 
 *Building, learning, and improving — one project at a time.*
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ⭐ Feel free to explore my repositories and connect with me!
 
-\</div>
+</div>
