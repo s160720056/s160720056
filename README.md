@@ -136,19 +136,17 @@ Beyond coding, my experience as a **Coding Teacher** (Python & Web Dev) and an *
 ## 🎧 Coding Vibes & Dev Quote
 
 <div align="center">
-  <!-- SPOTIFY WIDGET (Baca panduan di bawah untuk mengaktifkan) -->
-  <!--
-  <a href="https://open.spotify.com/user/USERNAME_SPOTIFY_ANDA">
-    <img src="https://novatorem-self.vercel.app/api/spotify" alt="Spotify Now Playing" />
-  </a>
-  -->
-
-  <!-- ALTERNATIF LAGU STATIS (Lofi Girl / Coding Playlist di Spotify) -->
-  <a href="https://open.spotify.com/playlist/0vvXsWCC9xrXsKd4FyS8kM">
-    <img src="https://img.shields.io/badge/Spotify-Lofi_Beats_to_Code_To-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Coding Playlist"/>
-  </a>
+  <!-- SoundCloud Card / Button -->
+  <!-- <a href="https://soundcloud.com/USERNAME_ANDA/NAMA_TRACK_ATAU_PLAYLIST">
+    <img src="https://img.shields.io/badge/SoundCloud-Play_My_Coding_Mix-FF5500?style=for-the-badge&logo=soundcloud&logoColor=white" alt="SoundCloud" />
+  </a> -->
 
   <br/><br/>
+
+  <!-- Animasi Gelombang Musik (Equalizer SVG) -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2000&pause=500&color=FF5500&center=true&vCenter=true&width=400&height=30&lines=%E2%96%81%E2%96%82%E2%96%83%E2%96%84%E2%96%85%E2%96%86%E2%96%87+Now+Vibing+to+Lo-Fi+Beats+%E2%96%87%E2%96%86%E2%96%85%E2%96%84%E2%96%83%E2%96%82%E2%96%81" alt="Equalizer" />
+
+  <br/>
 
   <!-- RANDOM DEV QUOTE -->
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote"/>
