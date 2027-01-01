@@ -1,42 +1,195 @@
-# 💫 About Me
+# 👋 Hi, I'm Fernando Wilim!
 
-👋 Hi, I'm Fernando Wilim, S.Kom., a Software Engineer and Web Developer with a background in Information Systems and professional experience across software development, education, and business operations.
+\<div align="center">
 
-I specialize in designing, developing, and maintaining web-based applications using **Laravel, PHP, JavaScript, HTML, CSS, and Python**. Throughout my development journey, I have worked on various software projects for different organizations, companies, and business requirements.
+### Software Engineer | Laravel Developer | Web Application Developer
 
-My development experience includes:
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Practical+Software+Solutions;Laravel+%26+PHP+Web+Development;From+Ideas+to+Production;Exploring+AI%2C+Infrastructure+%26+Cybersecurity](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Building+Practical+Software+Solutions;Laravel+%26+PHP+Web+Development;From+Ideas+to+Production;Exploring+AI%2C+Infrastructure+%26+Cybersecurity)" alt="Typing SVG" />
 
-- **ScalePro** – A web-based weighbridge management system for truck weighing transactions, data management, and business monitoring.
-- **Accounting & Bookkeeping Systems** – Applications designed to support financial records and company bookkeeping processes.
-- **Company Profile Websites** – Websites developed for different companies to establish their online presence and showcase their business identity.
-- **Customer Relationship Management (CRM) Systems** – Laravel-based applications developed to support customer management and business operations.
-- **Client-Based Software Development** – Experience working at a Software House, developing various web applications and customized solutions based on different client requirements.
-- **PHP Native Student Management System** – My first software development project, built for a basketball organization to manage student information and administrative records.
-
-One aspect of my development journey that I particularly value is that these projects were initially designed and developed without relying on AI coding assistants or AI-generated code. I built my foundation through independent problem-solving, understanding documentation, writing code, debugging, and learning directly from practical development challenges. This experience helped me develop a stronger understanding of programming fundamentals and software development processes.
-
-Beyond software development, I have also worked as a **Coding Teacher**, teaching Python and web development, and as an **Operational Manager**, overseeing daily operations, scheduling, and team coordination. These experiences have strengthened my ability to connect technical solutions with real-world business requirements.
-
-I am also interested in **IT Infrastructure, System Architecture, Artificial Intelligence, Machine Learning, and Cybersecurity**, particularly in exploring how emerging technologies can improve system reliability, operational efficiency, and business processes.
-
-My goal is to continuously grow as a technology professional, combining software engineering expertise, infrastructure knowledge, analytical thinking, and management capabilities to develop practical and impactful solutions.
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/wilim_san) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/fernando-wilim) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:xtrac8996@gmail.com) 
-
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Framework7](https://img.shields.io/badge/framework7-%23EE350F.svg?style=for-the-badge&logo=framework7&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Ionic](https://img.shields.io/badge/Ionic-%233880FF.svg?style=for-the-badge&logo=Ionic&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![AMD](https://img.shields.io/badge/AMD-%23000000.svg?style=for-the-badge&logo=amd&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![EA](https://img.shields.io/badge/ea-%23000000.svg?style=for-the-badge&logo=ea&logoColor=white) ![Sidequest](https://img.shields.io/badge/sidequest-%23101227.svg?style=for-the-badge&logo=sidequest&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white) ![Home Assistant](https://img.shields.io/badge/home%20assistant-%2341BDF5.svg?style=for-the-badge&logo=home-assistant&logoColor=white)
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=s160720056&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=s160720056&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=s160720056&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+\</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=s160720056&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 💫 About Me
+
+Hi! I'm **Fernando Wilim, S.Kom.**, a Software Engineer and Web Developer with an academic background in Information Systems and professional experience in software development, education, and business operations.
+
+My primary focus is building practical, scalable, and business-oriented web applications. I enjoy turning real-world requirements into functional software solutions, from understanding business processes and designing systems to development, deployment, and maintenance.
+
+### 🚀 Development Experience
+
+Throughout my development journey, I have worked on various projects for different organizations, companies, and clients, including:
+
+- **ScalePro** – A web-based weighbridge management system designed to manage truck weighing transactions, customer data, reporting, and business monitoring.
+- **Accounting & Bookkeeping Systems** – Custom applications for managing financial records and company bookkeeping operations.
+- **Company Profile Websites** – Professional websites developed for different companies to establish their online presence and showcase their business identity.
+- **Customer Relationship Management (CRM)** – Laravel-based applications designed to support customer management and business workflows.
+- **Software House Projects** – Professional experience working in a software house, developing various web applications and customized software solutions based on different client requirements.
+- **PHP Native Student Management System** – My first software development project, built for a basketball organization to manage student information and administrative records.
+
+### 💻 My Development Philosophy
+
+An important part of my journey is that the projects mentioned above were initially developed without AI coding assistants or AI-generated code.
+
+I built my foundation through hands-on programming, independent problem-solving, technical documentation, debugging, and learning through real development challenges.
+
+I believe that understanding the fundamentals of programming and knowing how systems work internally are essential qualities of a good software engineer.
+
+### 👨‍💼 Beyond Programming
+
+My professional experience also extends beyond software development:
+
+- **Independent Web Developer** – Building and maintaining web applications for different business requirements.
+- **Software House Developer** – Working on client-based projects and customized software solutions.
+- **Coding Teacher** – Teaching Python programming and web development.
+- **Operational Manager** – Managing daily operations, scheduling, workflow coordination, and team activities.
+
+These experiences have helped me develop a balanced perspective between technical implementation, business requirements, communication, and operational management.
+
+### 🔭 Areas of Interest
+
+- Software Engineering & System Architecture
+- Laravel & Backend Development
+- IT Infrastructure & Virtualization
+- Artificial Intelligence & Machine Learning
+- Cybersecurity & Vulnerability Assessment
+- Database Management & System Integration
+
+### 🎯 My Goal
+
+To continuously grow as a technology professional by combining software engineering, infrastructure knowledge, analytical thinking, and management capabilities to build reliable and meaningful technology solutions.
+
+---
+
+## 🌐 Connect With Me
+
+\<p align="left">
+&#x20; \<a href="[https://instagram.com/wilim_san](https://instagram.com/wilim_san)">
+&#x20;   \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://linkedin.com/in/fernando-wilim](https://linkedin.com/in/fernando-wilim)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:xtrac8996\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+### Core Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=php,laravel,js,python,html,css&perline=8](https://skillicons.dev/icons?i=php,laravel,js,python,html,css\&perline=8)" />
+\</p>
+
+### Frontend & Frameworks
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=bootstrap,tailwind,sass,jquery,flutter&perline=8](https://skillicons.dev/icons?i=bootstrap,tailwind,sass,jquery,flutter\&perline=8)" />
+\</p>
+
+Additional experience: Ionic, Framework7, React Query, WordPress.
+
+### Database & Data Processing
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,sqlite&perline=8](https://skillicons.dev/icons?i=mysql,mongodb,sqlite\&perline=8)" />
+\</p>
+
+Additional tools: NumPy, Pandas.
+
+### Development Tools & Infrastructure
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,linux,arduino&perline=8](https://skillicons.dev/icons?i=git,github,linux,arduino\&perline=8)" /> \</p>
+
+Additional tools and platforms: NPM, Gradle, Windows Terminal, Ubuntu, Proxmox, VMware, cPanel, Selenium, and Home Assistant.
+
+### Other Languages & Technologies
+
+C, C++, C#, Java, Go, Kotlin, Swift.
+
+### UI/UX & Design
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=figma&perline=8](https://skillicons.dev/icons?i=figma\&perline=8)" />
+\</p>
+
+Additional tools: Adobe XD, Canva.
+
+---
+
+## 📊 GitHub Analytics
+
+\<div align="center">
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=s160720056&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false](https://github-readme-stats.vercel.app/api?username=s160720056\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true\&count_private=false)" />
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=s160720056&layout=compact&theme=tokyonight&hide_border=true&count_private=false](https://github-readme-stats.vercel.app/api/top-langs/?username=s160720056\&layout=compact\&theme=tokyonight\&hide_border=true\&count_private=false)" />
+
+\<br/>
+
+\<img src="[https://streak-stats.demolab.com?user=s160720056&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=s160720056\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+\<div align="center">
+
+\<img src="[https://github-profile-trophy.vercel.app/?username=s160720056&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1](https://github-profile-trophy.vercel.app/?username=s160720056\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=4\&row=1)" />
+
+\</div>
+
+---
+
+## 📈 Contribution Activity
+
+\<div align="center">
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=s160720056&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=s160720056\&theme=tokyo-night\&hide_border=true\&area=true)" />
+
+\</div>
+
+---
+
+## 🎧 Music & Coding
+
+A little music makes every coding session better.
+
+\<!--
+Enable this section after connecting your Spotify account:
+[https://spotify-recently-played.jeffreyca.workers.dev/](https://spotify-recently-played.jeffreyca.workers.dev/)
+
+Replace YOUR_WIDGET_ID with the ID generated by the service.
+
+\<img src="[https://spotify-recently-played.jeffreyca.workers.dev/svg?user=YOUR_WIDGET_ID&theme=tokyonight&count=3](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=YOUR_WIDGET_ID\&theme=tokyonight\&count=3)" />
+\-->
+
+---
+
+## 👀 Profile Visitors
+
+\<div align="center">
+
+\<img src="[https://komarev.com/ghpvc/?username=s160720056&label=Profile%20Views&color=36BCF7&style=for-the-badge](https://komarev.com/ghpvc/?username=s160720056\&label=Profile%20Views\&color=36BCF7\&style=for-the-badge)" />
+
+\<br/>\<br/>
+
+**Thanks for visiting my profile!**
+
+*Building, learning, and improving — one project at a time.*
+
+\</div>
+
+---
+
+\<div align="center">
+
+⭐ Feel free to explore my repositories and connect with me!
+
+\</div>
