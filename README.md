@@ -2,15 +2,21 @@
 
 👋 Hi, I'm Fernando Wilim, S.Kom., a Software Engineer and Web Developer with a background in Information Systems and experience spanning software development, education, and business operations.
 
-I specialize in designing, developing, and maintaining web-based applications using **Laravel, PHP, JavaScript, HTML, CSS, and Python**. I have hands-on experience building software products from the initial planning and system design stages to development, deployment, and ongoing maintenance.
+I specialize in designing, developing, and maintaining web-based applications using **Laravel, PHP, JavaScript, HTML, CSS, and Python**. Throughout my development journey, I have worked on various projects for different organizations and business needs, ranging from custom management systems to business-oriented web applications.
 
-One of my notable projects is **ScalePro**, a web-based weighbridge management system designed to streamline truck weighing transactions, data management, and business monitoring. Through this project, I gained practical experience in application architecture, database management, multi-tenant systems, and server deployment.
+My experience includes developing several Laravel-based applications, such as:
+- **ScalePro** – A web-based weighbridge management system for truck weighing transactions, data management, and business monitoring.
+- **Accounting & Bookkeeping Systems** – Applications designed to support financial records and company bookkeeping processes.
+- **Company Profile Websites** – Websites developed for different companies to establish their online presence and showcase their business identity.
+- **Customer Relationship Management (CRM) Systems** – Laravel-based applications developed to support customer management and business operations.
+
+My first software development project was a **PHP Native Student Management System for a Basketball Organization**, where I built an application to manage student information and administrative records. This project marked the beginning of my journey in software development and helped establish my foundation in backend programming and database management.
 
 Beyond software development, I have experience working as a **Coding Teacher**, teaching Python and web development, and as an **Operational Manager**, overseeing daily operations, scheduling, and team coordination. These experiences have strengthened my ability to connect technical solutions with real-world business requirements.
 
 I am also interested in **IT Infrastructure, System Architecture, Artificial Intelligence, Machine Learning, and Cybersecurity**, particularly in exploring how emerging technologies can improve system reliability, operational efficiency, and business processes.
 
-My goal is to continuously grow as a technology professional, combining technical expertise with analytical thinking, problem-solving, and management capabilities to develop practical and impactful solutions.
+My goal is to continuously grow as a technology professional, combining software engineering expertise, infrastructure knowledge, analytical thinking, and management capabilities to develop practical and impactful solutions.
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/wilim_san) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/fernando-wilim) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:xtrac8996@gmail.com) 
