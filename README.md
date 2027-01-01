@@ -135,18 +135,22 @@ Beyond coding, my experience as a **Coding Teacher** (Python & Web Dev) and an *
 
 ## 🎧 Coding Vibes & Dev Quote
 
+
 <div align="center">
-  <!-- SoundCloud Card / Button -->
-  <!-- <a href="https://soundcloud.com/USERNAME_ANDA/NAMA_TRACK_ATAU_PLAYLIST">
-    <img src="https://img.shields.io/badge/SoundCloud-Play_My_Coding_Mix-FF5500?style=for-the-badge&logo=soundcloud&logoColor=white" alt="SoundCloud" />
-  </a> -->
+  <!-- SoundCloud & YouTube Music Badges -->
+  <a href="https://soundcloud.com/lofi_girl">
+    <img src="https://img.shields.io/badge/SoundCloud-Lofi_Beats_to_Code_To-FF5500?style=for-the-badge&logo=soundcloud&logoColor=white" alt="SoundCloud"/>
+  </a>
+  <a href="https://www.youtube.com/watch?v=jfKfPfyJRdk">
+    <img src="https://img.shields.io/badge/YouTube_Music-24/7_Coding_Radio-FF0000?style=for-the-badge&logo=youtubemusic&logoColor=white" alt="YouTube Music"/>
+  </a>
 
   <br/><br/>
 
-  <!-- Animasi Gelombang Musik (Equalizer SVG) -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2000&pause=500&color=FF5500&center=true&vCenter=true&width=400&height=30&lines=%E2%96%81%E2%96%82%E2%96%83%E2%96%84%E2%96%85%E2%96%86%E2%96%87+Now+Vibing+to+Lo-Fi+Beats+%E2%96%87%E2%96%86%E2%96%85%E2%96%84%E2%96%83%E2%96%82%E2%96%81" alt="Equalizer" />
+  <!-- Visual Equalizer -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2500&pause=500&color=58A6FF&center=true&vCenter=true&width=420&height=28&lines=%E2%99%AA+Click+above+to+play+coding+beats+%E2%99%AA;%E2%96%81%E2%96%82%E2%96%84%E2%96%86%E2%96%88+Stay+Focused+%26+Keep+Building+%E2%96%88%E2%96%86%E2%96%84%E2%96%82%E2%96%81" alt="Music Wave" />
 
-  <br/>
+  <br/><br/>
 
   <!-- RANDOM DEV QUOTE -->
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote"/>
